@@ -1,0 +1,60 @@
+{
+  "matrix_pattern": {
+    "version": "1.0.0",
+    "initialized": true,
+    "created": "2025-08-31T01:04:13.627Z",
+    "id": "bcf1b956-8fb1-4d9a-b71f-bc7305076fc5",
+    "config": {
+      "max_patterns": 1000,
+      "auto_cleanup": true,
+      "sync": {
+        "horizontal": {
+          "enabled": true,
+          "conflict_resolution": "merge",
+          "auto_sync": false
+        },
+        "vertical": {
+          "enabled": true,
+          "conflict_resolution": "latest",
+          "auto_sync": false
+        }
+      },
+      "validation": {
+        "strict_mode": true,
+        "forward_only": true,
+        "allow_overwrites": false
+      }
+    },
+    "directories": {
+      "matrix": ".matrix_pattern/matrix",
+      "metadata": ".matrix_pattern/metadata",
+      "horizontals": ".matrix_pattern/metadata/horizontals",
+      "sync_reports": ".matrix_pattern/metadata/sync-reports"
+    },
+    "horizontals": {
+      "api": {
+        "description": "Api layer patterns",
+        "sync_strategy": "merge",
+        "priority": 1
+      },
+      "schema": {
+        "description": "Schema layer patterns",
+        "sync_strategy": "merge",
+        "priority": 2
+      },
+      "tests": {
+        "description": "Tests layer patterns",
+        "sync_strategy": "merge",
+        "priority": 3
+      }
+    },
+    "mcp": {
+      "enabled": false,
+      "server_config": {
+        "name": "matrix-pattern-mcp-server",
+        "version": "1.0.0",
+        "description": "Advanced pattern management and synchronization server"
+      }
+    }
+  }
+}

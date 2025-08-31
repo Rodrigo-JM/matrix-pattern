@@ -1,0 +1,9 @@
+{
+  "name": "ui",
+  "description": "User interface patterns",
+  "sync_strategy": "replace",
+  "priority": 2,
+  "created": "2025-08-31T01:03:33.684Z",
+  "last_sync": null,
+  "cells_count": 0
+}

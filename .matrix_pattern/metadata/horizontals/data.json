@@ -1,0 +1,9 @@
+{
+  "name": "data",
+  "description": "Data layer patterns",
+  "sync_strategy": "merge",
+  "priority": 3,
+  "created": "2025-08-31T01:03:33.685Z",
+  "last_sync": null,
+  "cells_count": 0
+}

@@ -1,0 +1,16 @@
+# Matrix Pattern System files
+.matrix_pattern/logs/
+.matrix_pattern/backups/
+.matrix_pattern/temp/
+
+# Keep structure but ignore data
+.matrix_pattern/matrix/*
+!.matrix_pattern/matrix/.gitkeep
+
+# Keep sync reports
+!.matrix_pattern/metadata/sync-reports/
+
+# Development files
+*.log
+*.tmp
+.DS_Store

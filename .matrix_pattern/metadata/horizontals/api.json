@@ -1,0 +1,9 @@
+{
+  "name": "api",
+  "description": "Api layer patterns",
+  "sync_strategy": "merge",
+  "priority": 1,
+  "created": "2025-08-31T01:04:13.631Z",
+  "last_sync": null,
+  "cells_count": 0
+}

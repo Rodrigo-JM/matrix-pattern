@@ -1,0 +1,9 @@
+{
+  "name": "tests",
+  "description": "Tests layer patterns",
+  "sync_strategy": "merge",
+  "priority": 3,
+  "created": "2025-08-31T01:04:13.633Z",
+  "last_sync": null,
+  "cells_count": 0
+}
